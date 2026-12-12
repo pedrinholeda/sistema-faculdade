@@ -18,7 +18,7 @@
     "express-handlebars": "^9.0.6",
     "express-session": "^1.19.0",
     "font-awesome": "^4.7.0",
-    "mongoose": "^9.12.3",
+    "mongoose": "^9.13.4",
     "multer": "^2.5.0",
     "nodemailer": "^10.6.1",
     "nodemailer-express-handlebars": "^7.0.0",
@@ -26,7 +26,7 @@
     "passport-local": "^1.0.0"
   },
   "devDependencies": {
-    "mongodb-memory-server": "^11.3.0",
+    "mongodb-memory-server": "^12.0.0",
     "nodemon": "^3.1.14",
     "supertest": "^7.3.2"
   },
